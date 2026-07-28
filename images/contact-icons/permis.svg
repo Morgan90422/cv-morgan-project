@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img" aria-hidden="true">
+  <title>Icône permis B</title>
+  <path d="M3 13l2-5a2 2 0 0 1 2-1h10a2 2 0 0 1 2 1l2 5" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="2" y="13" width="20" height="5" rx="1.5" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <circle cx="7" cy="18.3" r="1.4" fill="#FFFFFF"/>
+  <circle cx="17" cy="18.3" r="1.4" fill="#FFFFFF"/>
+</svg>

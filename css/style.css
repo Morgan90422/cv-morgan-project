@@ -1,0 +1,339 @@
+/* ==========================================================================
+   style.css
+   Feuille de style principale du CV.
+   Sommaire :
+   1. Variables (palette de couleurs, polices)
+   2. Base (body, titres, texte)
+   3. Conteneur général du CV
+   4. En-tête (photo, nom, contact)
+   5. Colonne de gauche (sidebar)
+   6. Contenu principal (profil, formations, stages, expériences)
+   7. Pied de page
+   8. Effets graphiques (survol)
+   ========================================================================== */
+
+/* ---------- 1. Variables ---------- */
+:root {
+  /* Palette de couleurs */
+  --color-accent: #17abb3;
+  --color-text: #333333;
+  --color-border: #e3e3e3;
+  --color-bg-light: #f5f5f5;
+  --color-white: #ffffff;
+
+  /* Deux polices : Lato pour les titres, Raleway pour le texte courant */
+  --font-title: "Lato", Arial, sans-serif;
+  --font-body: "Raleway", Arial, sans-serif;
+}
+
+/* ---------- 2. Base ---------- */
+body {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-text);
+  background-color: var(--color-border);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-title);
+  font-weight: 700;
+}
+
+/* Texte réservé aux lecteurs d'écran (ex : équivalent textuel des étoiles),
+   invisible à l'écran mais toujours accessible au clavier/lecteur d'écran */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- 3. Conteneur général ---------- */
+.cv {
+  /* Largeur imposée, centrée dans le navigateur */
+  width: 1160px;
+  margin: 0 auto;
+  background-color: var(--color-white);
+  overflow: hidden; /* empêche les enfants flex de déborder des coins arrondis futurs */
+}
+
+/* ---------- 4. En-tête ---------- */
+.cv-header {
+  display: flex;
+  align-items: center;
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  padding: 2.5rem 3rem;
+}
+
+.photo-wrapper {
+  flex: 0 0 auto;
+  margin-right: 2.75rem;
+}
+
+.photo-lien {
+  display: block;
+  border-radius: 50%;
+  cursor: zoom-in; /* Effet n°2 : le curseur indique qu'on peut zoomer */
+}
+
+.photo-profil {
+  width: 9.375rem; /* 150px */
+  height: 9.375rem;
+  border-radius: 50%;
+  border: 5px solid var(--color-white);
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.photo-lien:hover .photo-profil,
+.photo-lien:focus-visible .photo-profil {
+  transform: scale(1.04);
+}
+
+.identite {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.nom {
+  font-size: 2.75rem;
+  line-height: 1.1;
+  margin-bottom: 0.5rem;
+}
+
+.poste {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-liste {
+  display: flex;
+  flex-wrap: wrap;
+  width: 21rem; /* 2 colonnes de 2 lignes, comme sur la maquette */
+}
+
+.contact-liste li {
+  flex: 0 0 50%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.65rem;
+  font-size: 0.95rem;
+}
+
+.contact-liste a {
+  display: flex;
+  align-items: center;
+}
+
+.contact-liste img {
+  width: 1rem;
+  height: 1rem;
+  margin-right: 0.6rem;
+  flex-shrink: 0;
+}
+
+/* ---------- 5. Corps : sidebar + contenu ---------- */
+.cv-corps {
+  display: flex;
+  align-items: flex-start;
+}
+
+.sidebar {
+  flex: 0 0 300px;
+  background-color: var(--color-bg-light);
+  padding: 2.5rem 1.75rem;
+}
+
+.sidebar section {
+  margin-bottom: 2.25rem;
+}
+
+.sidebar section:last-child {
+  margin-bottom: 0;
+}
+
+.sidebar h2 {
+  color: var(--color-accent);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Compétences : nom à gauche, étoiles à droite */
+.competence {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.65rem;
+  font-size: 0.95rem;
+}
+
+.competence .nom-competence {
+  font-weight: 700;
+}
+
+.etoiles {
+  color: var(--color-accent);
+  letter-spacing: 0.1rem;
+}
+
+.etoiles .etoile-vide {
+  color: var(--color-border);
+}
+
+/* Langues : nom + niveau alignés en colonnes */
+.langue {
+  display: flex;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.langue-nom {
+  font-weight: 700;
+  flex: 0 0 6.5rem;
+}
+
+/* Qualités et centres d'intérêt : listes à puces carrées */
+.liste-puces li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.55rem;
+  font-size: 0.95rem;
+}
+
+.liste-puces li::before {
+  content: "";
+  display: inline-block;
+  width: 0.4rem;
+  height: 0.4rem;
+  margin-right: 0.65rem;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+/* ---------- 6. Contenu principal ---------- */
+.contenu {
+  flex: 1 1 auto;
+  padding: 2.5rem 3rem;
+  min-width: 0; /* évite qu'un long mot ne fasse déborder le flex item */
+}
+
+.contenu h2 {
+  color: var(--color-accent);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.contenu section {
+  margin-bottom: 2.5rem;
+}
+
+.contenu section:last-child {
+  margin-bottom: 0;
+}
+
+/* Rubrique "Profil" : 1ère ligne indentée + texte justifié (demande du brief) */
+.profil p {
+  text-indent: 2em;
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+
+.profil p:last-child {
+  margin-bottom: 0;
+}
+
+/* Formations / Stages / Expérience professionnelle */
+.groupe-entrees {
+  border-top: 1px solid var(--color-border);
+}
+
+.entree {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 1rem 1rem 1.15rem;
+  border-bottom: 1px solid var(--color-border);
+  border-left: 4px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.entree-titre {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 0.2rem;
+}
+
+.entree-lieu {
+  font-style: italic;
+  color: var(--color-text);
+  font-size: 0.85rem;
+}
+
+.entree-date {
+  font-size: 0.9rem;
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+
+/* ---------- 7. Pied de page ---------- */
+.cv-footer {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  text-align: center;
+  padding: 1.75rem 1rem;
+}
+
+.reseaux {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 0.9rem;
+}
+
+.reseaux li {
+  margin: 0 0.6rem;
+}
+
+.reseaux img {
+  width: 1.375rem;
+  height: 1.375rem;
+  transition: opacity 0.2s ease;
+}
+
+.maj {
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+/* ---------- 8. Effets graphiques (survol) ---------- */
+
+/* Effet n°1 : au survol d'une formation / stage / expérience */
+.entree:hover {
+  background-color: var(--color-border);
+  border-left-color: var(--color-accent);
+}
+
+/* Effet n°3 : au survol d'une icône de réseau social, l'opacité diminue */
+.reseaux a:hover img,
+.reseaux a:focus-visible img {
+  opacity: 0.65;
+}

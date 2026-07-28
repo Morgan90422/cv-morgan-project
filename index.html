@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV en ligne – Nolan Graciem – Développeur Web et Web Mobile</title>
+  <meta name="description" content="CV en ligne de Nolan Graciem, développeur web et web mobile.">
+  <meta name="author" content="Nolan Graciem">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
+
+  <!-- Police "Lato" (titres) : importée via Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- Feuilles de style : reset, puis police Raleway auto-hébergée, puis styles du CV -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="cv">
+
+    <!-- ============ EN-TÊTE ============ -->
+    <header class="cv-header">
+
+      <div class="photo-wrapper">
+        <!-- Effet n°2 : au clic, la photo s'ouvre en grand (lien direct vers l'image) -->
+        <a class="photo-lien" href="images/photo-profil.jpg" target="_blank" rel="noopener"
+           aria-label="Agrandir la photo de profil dans un nouvel onglet">
+          <img class="photo-profil" src="images/photo-profil.jpg"
+               alt="Photo de profil de Nolan Graciem" width="150" height="150">
+        </a>
+      </div>
+
+      <div class="identite">
+        <h1 class="nom">Nolan Graciem</h1>
+        <p class="poste">Développeur Web et Web Mobile</p>
+
+        <ul class="contact-liste">
+          <li>
+            <a href="mailto:nolan.graciem@gmail.com">
+              <img src="images/contact-icons/mail.svg" alt="" width="16" height="16">
+              <span>Mail</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=Stockholm%2C+Suède" target="_blank" rel="noopener">
+              <img src="images/contact-icons/adresse.svg" alt="" width="16" height="16">
+              <span>Adresse</span>
+            </a>
+          </li>
+          <li>
+            <a href="tel:+33600000000">
+              <img src="images/contact-icons/telephone.svg" alt="" width="16" height="16">
+              <span>Téléphone</span>
+            </a>
+          </li>
+          <li>
+            <img src="images/contact-icons/permis.svg" alt="" width="16" height="16">
+            <span>Permis B</span>
+          </li>
+        </ul>
+      </div>
+
+    </header>
+
+    <!-- ============ CORPS : SIDEBAR + CONTENU ============ -->
+    <div class="cv-corps">
+
+      <!-- ========== Colonne de gauche ========== -->
+      <aside class="sidebar">
+
+        <section aria-labelledby="titre-competences">
+          <h2 id="titre-competences">Compétences</h2>
+
+          <div class="competence">
+            <span class="nom-competence">HTML</span>
+            <span class="etoiles" aria-hidden="true">★★★★<span class="etoile-vide">☆</span></span>
+            <span class="sr-only">4 sur 5</span>
+          </div>
+          <div class="competence">
+            <span class="nom-competence">CSS</span>
+            <span class="etoiles" aria-hidden="true">★★★★<span class="etoile-vide">☆</span></span>
+            <span class="sr-only">4 sur 5</span>
+          </div>
+          <div class="competence">
+            <span class="nom-competence">Javascript</span>
+            <span class="etoiles" aria-hidden="true">★★<span class="etoile-vide">☆☆☆</span></span>
+            <span class="sr-only">2 sur 5</span>
+          </div>
+          <div class="competence">
+            <span class="nom-competence">PHP</span>
+            <span class="etoiles" aria-hidden="true">★<span class="etoile-vide">☆☆☆☆</span></span>
+            <span class="sr-only">1 sur 5</span>
+          </div>
+        </section>
+
+        <section aria-labelledby="titre-langues">
+          <h2 id="titre-langues">Langues</h2>
+          <div class="langue">
+            <span class="langue-nom">Français</span>
+            <span>Langue maternelle</span>
+          </div>
+          <div class="langue">
+            <span class="langue-nom">Anglais</span>
+            <span>Professionnel TOEIC</span>
+          </div>
+          <div class="langue">
+            <span class="langue-nom">Espagnol</span>
+            <span>Notions</span>
+          </div>
+          <div class="langue">
+            <span class="langue-nom">Suédois</span>
+            <span>Notions</span>
+          </div>
+        </section>
+
+        <section aria-labelledby="titre-qualites">
+          <h2 id="titre-qualites">Qualités</h2>
+          <ul class="liste-puces">
+            <li>Esprit d'équipe</li>
+            <li>Autonomie</li>
+            <li>Organisation</li>
+            <li>Créativité</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="titre-interets">
+          <h2 id="titre-interets">Centres d'intérêt</h2>
+          <ul class="liste-puces">
+            <li>Lecture Fantasy et SF</li>
+            <li>VTT</li>
+            <li>Jeux vidéos</li>
+            <li>Nouvelles technologies</li>
+          </ul>
+        </section>
+
+      </aside>
+
+      <!-- ========== Contenu principal ========== -->
+      <main class="contenu">
+
+        <section class="profil" aria-labelledby="titre-profil">
+          <h2 id="titre-profil">Profil</h2>
+          <p>
+            Développeur web fraîchement diplômé du Titre Professionnel Développeur Web et Web
+            Mobile, je recherche un poste au sein d'une équipe où je pourrai mettre à profit mes
+            compétences en HTML, CSS et Javascript tout en continuant à apprendre auprès de
+            développeurs plus expérimentés.
+          </p>
+          <p>
+            Curieux et rigoureux, j'aime autant soigner le détail d'une interface que comprendre
+            ce qui se passe « sous le capot ». Sensible aux sujets environnementaux, je suis
+            particulièrement motivé à l'idée de mettre mes compétences au service d'un projet à
+            impact positif.
+          </p>
+        </section>
+
+        <section aria-labelledby="titre-formations">
+          <h2 id="titre-formations">Formations</h2>
+          <div class="groupe-entrees">
+            <div class="entree">
+              <div class="entree-info">
+                <h3 class="entree-titre">Titre Professionnel DWWM</h3>
+                <p class="entree-lieu">Centre Européen de Formation</p>
+              </div>
+              <p class="entree-date">2026/2027 en cours</p>
+            </div>
+            <div class="entree">
+              <div class="entree-info">
+                <h3 class="entree-titre">Titre Professionnel TSGERI</h3>
+                <p class="entree-lieu">AFPA . France</p>
+              </div>
+              <p class="entree-date">2013 - 2014</p>
+            </div>
+            <div class="entree">
+              <div class="entree-info">
+                <h3 class="entree-titre">Baccalauréat scientifique</h3>
+                <p class="entree-lieu">Lycée Joseph-Zobel . Martinique</p>
+              </div>
+              <p class="entree-date">2003</p>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="titre-stages">
+          <h2 id="titre-stages">Stages</h2>
+          <div class="groupe-entrees">
+            <div class="entree">
+              <div class="entree-info">
+                <h3 class="entree-titre">Technicien informatique</h3>
+                <p class="entree-lieu">DDTM </p>
+              </div>
+              <p class="entree-date">Mars 2013 - Avril 2014</p>
+            </div>
+            <div class="entree">
+              <div class="entree-info">
+                <h3 class="entree-titre">Technicien informatique</h3>
+                <p class="entree-lieu">Mairie de la ville</p>
+              </div>
+              <p class="entree-date">Janvier 2013 - Février 2014</p>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="titre-experiences">
+          <h2 id="titre-experiences">Expérience professionnelle</h2>
+          <div class="groupe-entrees">
+            <div class="entree">
+              <div class="entree-info">
+                <h3 class="entree-titre">Helpdesk Manager IT Nouvelle-Aquitaine</h3>
+                <p class="entree-lieu">Entreprise de services</p>
+              </div>
+              <p class="entree-date">2021 - 2025</p>
+            </div>
+            <div class="entree">
+              <div class="entree-info">
+                <h3 class="entree-titre">Helpdesk Manager</h3>
+                <p class="entree-lieu">Entreprise de services</p>
+              </div>
+              <p class="entree-date">Septembre 2018 - Décembre 2021</p>
+            </div>
+            <div class="entree">
+              <div class="entree-info">
+                <h3 class="entree-titre">Technicien helpdesk</h3>
+                <p class="entree-lieu">Entreprise de services</p>
+              </div>
+              <p class="entree-date">Septembre 2016 - Septembre 2018</p>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+    </div>
+
+    <!-- ============ PIED DE PAGE ============ -->
+    <footer class="cv-footer">
+      <ul class="reseaux">
+        <li>
+          <a href="https://www.linkedin.com/in/mon-profil" target="_blank" rel="noopener" aria-label="Mon profil LinkedIn">
+            <img src="images/icons/linkedin.svg" alt="" width="22" height="22">
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/mon-pseudo" target="_blank" rel="noopener" aria-label="Mon profil GitHub">
+            <img src="images/icons/github.svg" alt="" width="22" height="22">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/mon-pseudo" target="_blank" rel="noopener" aria-label="Mon profil Instagram">
+            <img src="images/icons/instagram.svg" alt="" width="22" height="22">
+          </a>
+        </li>
+      </ul>
+      <p class="maj">Mis à jour le : <time datetime="2026-07-27">27/07/2026</time></p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

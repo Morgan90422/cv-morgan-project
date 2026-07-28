@@ -1,0 +1,49 @@
+/* ==========================================================================
+   reset.css
+   Remise à zéro : on enlève les styles par défaut du
+   navigateur qui changent d'un navigateur à l'autre, pour repartir d'une
+   base neutre et identique partout.
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  /* box-sizing: border-box => les paddings et les bordures sont comptés
+     DANS la largeur/hauteur de l'élément, comme demandé. */
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  /* On NE fixe PAS de taille en pixels ici : on laisse le navigateur
+     appliquer la taille de police par défaut de l'utilisateur.
+      Tout le reste du CSS est écrit en "rem",
+     donc tout suivra automatiquement ce réglage. */
+  font-size: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
