@@ -352,3 +352,12 @@ h3 {
 .skip-link:focus {
   top: 0;
 }
+/* Respecte le réglage système "réduire les animations" :
+   désactive toutes les transitions/animations pour les personnes
+   qui l'ont activé dans les préférences de leur ordinateur */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
