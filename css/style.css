@@ -361,3 +361,48 @@ h3 {
     animation: none !important;
   }
 }
+/* ==========================================================================
+   Feuille de style d'impression : ne s'applique QUE quand on imprime
+   (ou "Aperçu avant impression" / export PDF), jamais à l'écran
+   ========================================================================== */
+@media print {
+
+  @page {
+    margin: 1.5cm;
+  }
+
+  /* Force le navigateur à imprimer les couleurs de fond (teal, gris clair),
+     qu'il supprime sinon par défaut pour économiser l'encre */
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  body {
+    background-color: var(--color-white);
+  }
+
+  .cv {
+    width: 100%;
+    box-shadow: none;
+  }
+
+  /* Le lien d'accessibilité n'a aucun sens sur papier */
+  .skip-link {
+    display: none;
+  }
+
+  /* Évite qu'une formation/stage/expérience soit coupée entre deux pages */
+  .entree,
+  .sidebar section {
+    break-inside: avoid;
+  }
+
+  /* Les liens LinkedIn/GitHub/Instagram sont cliquables à l'écran,
+     mais inutiles sur papier : on affiche l'adresse en clair à la place */
+  .reseaux a[href]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.65rem;
+    color: var(--color-white);
+  }
+}
