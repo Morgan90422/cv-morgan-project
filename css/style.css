@@ -337,3 +337,18 @@ h3 {
 .reseaux a:focus-visible img {
   opacity: 0.65;
 }
+/* Lien d'accessibilité : invisible sauf quand on le sélectionne au clavier (touche Tab) */
+.skip-link {
+  position: absolute;
+  top: -3rem;
+  left: 0;
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  padding: 0.75rem 1.25rem;
+  z-index: 100;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+}
